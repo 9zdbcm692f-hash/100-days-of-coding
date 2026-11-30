@@ -23,7 +23,7 @@ int main(int argc, char *argv[]) {
             else
                 consonants++;
         }
-        // digits, spaces, punctuation, and newlines are ignored
+        
     }
 
     fclose(fp);
